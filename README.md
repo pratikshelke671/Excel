@@ -1,8 +1,4 @@
-# Dashboard Presentation — Data Dashboard & Storytelling
 
-**A polished dashboard presentation delivered as an Excel workbook** that demonstrates end-to-end dashboard design: data preparation, charting, layout, and storytelling for business users. This project is ideal for showcasing visualization best practices, data-driven insights, and presentation-ready outputs that stakeholders can consume without special software.
-
----
 
 ##  Project summary
 This workbook demonstrates how to convert raw data into a clear, actionable presentation. The dashboard emphasizes clarity and storytelling, combining KPIs, trend charts, category breakdowns, and annotated insights so decision-makers can act quickly. It’s designed to be used in meetings, exported as PDF/PowerPoint, or shown live during presentations.
